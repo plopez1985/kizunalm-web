@@ -27,12 +27,17 @@ export const navLinks = [
 
 export const hero = {
   recipient: 'Cada persona que te escribe',
-  title: 'Tus clientes te escriben. Tu negocio responde.',
-  lead: 'Ordeno tu WhatsApp, escribo tus publicaciones y armo tu página web para emprendedoras y pymes en Chile, para que cada canal diga lo mismo y tus clientes compren sin dudar. Con propuesta clara y por escrito antes de empezar.',
+  title: 'Deja de perder ventas por demorarte en responder.',
+  lead: 'Ordeno tu WhatsApp, reescribo tus publicaciones y armo tu página web en 48 horas a 5 días hábiles. Dejo tu negocio listo para cerrar clientes en Chile sin dudar, con propuesta por escrito antes de empezar.',
   primaryCta: 'Ver planes',
   secondaryCta: 'Escríbeme por WhatsApp',
-  whatsappMessage: 'Hola Patricia, vi KIZUNALM y quiero saber qué plan me conviene. Mi negocio es: ',
-  promises: ['Propuesta por escrito antes de empezar', 'Los textos los escribo yo', 'Rondas de revisión por escrito', 'Pago único, sin mensualidad obligatoria'],
+  whatsappMessage: 'Hola Patricia, vi KIZUNALM y quiero saber qué plan me conviene para vender más. Mi negocio es: ',
+  promises: [
+    'Entrega rápida: 48 hrs a 5 días hábiles',
+    'Todos los textos los escribo yo',
+    'Propuesta por escrito y rondas de revisión',
+    'Pago único, sin mensualidad obligatoria',
+  ],
   sealNote: 'Kizuna (絆), en japonés: el vínculo entre las personas.',
 } as const;
 
@@ -49,36 +54,36 @@ export interface Service {
 }
 
 export const servicesIntro = {
-  title: 'Tres canales. Una sola voz.',
-  lead: 'Tu cliente te encuentra en Google, te compara en Instagram o Mercado Libre y te pregunta por WhatsApp. Si en cada lugar encuentra algo distinto, duda. Yo me encargo de que en los tres encuentre lo mismo: claro, completo y con tu tono.',
+  title: 'Tres canales. Un solo sistema de ventas.',
+  lead: 'Tu cliente te busca en Google, te compara en Instagram o Mercado Libre y te escribe por WhatsApp. Si en cada lugar encuentra respuestas lentas o información incompleta, le compra a otro. Yo conecto los tres canales para que vendan por ti.',
 };
 
 export const services: readonly Service[] = [
   {
     id: 'whatsapp',
     channel: 'WhatsApp',
-    title: 'Atención al cliente ordenada',
-    problem: 'Respondes lo mismo veinte veces al día y algunas consultas se quedan sin respuesta.',
-    solution: 'Escribo tus respuestas y ordeno tu WhatsApp Business para que respondas rápido, bien y siempre igual, aunque no estés tú.',
-    deliverables: ['Respuestas rápidas escritas', 'Catálogo de WhatsApp', 'Guía de respuestas para tu equipo'],
+    title: 'Respuestas rápidas que cierran ventas',
+    problem: 'Pierdes tiempo respondiendo lo mismo veinte veces al día y muchas consultas se enfrían sin comprar.',
+    solution: 'Escribo tus respuestas de cierre y ordeno tu WhatsApp Business en 48 horas hábiles para que atiendas al instante y conviertas consultas en pagos.',
+    deliverables: ['Hasta 25 respuestas rápidas escritas', 'Catálogo de WhatsApp ordenado', 'Etiquetas de seguimiento y guía para tu equipo'],
     planId: 'atencion-ordenada',
   },
   {
     id: 'listings',
     channel: 'Publicaciones',
-    title: 'Publicaciones que dan ganas de comprar',
-    problem: 'Tus productos son buenos, pero la publicación no lo muestra y te preguntan lo que ya debería estar escrito.',
-    solution: 'Reescribo títulos, descripciones y fichas para que tu producto se encuentre, se entienda y se elija.',
-    deliverables: ['Títulos y descripciones', 'Atributos completos', 'Orden de fotos recomendado'],
+    title: 'Publicaciones que filtran curiosos y venden',
+    problem: 'Tus productos son buenos, pero te llenan de preguntas obvias ("precio", "envío") y pocos concretan la compra.',
+    solution: 'Reescribo títulos, descripciones y fichas en 3 días hábiles para que tu comprador encuentre lo que busca, entienda el valor y elija tu producto.',
+    deliverables: ['Títulos y descripciones persuasivas', 'Atributos o ficha técnica completos', 'Orden estratégico de fotos recomendado'],
     planId: 'publicaciones-que-venden',
   },
   {
     id: 'web',
     channel: 'Página web',
-    title: 'Tu negocio, listo para destacar en internet',
-    problem: 'Te buscan y no te encuentran, o encuentran algo que no se ve serio.',
-    solution: 'Armo una página liviana, pensada para el celular y con todos los textos escritos, que termina en un botón para escribirte.',
-    deliverables: ['Página de hasta 6 secciones', 'Textos incluidos', 'Botón de WhatsApp con mensaje armado'],
+    title: 'Tu web rápida, lista para traer clientes',
+    problem: 'Te buscan en internet y no te encuentran, o pierdes ventas frente a competidores que se ven más establecidos.',
+    solution: 'Armo una página liviana en 3 días hábiles, pensada primero para el celular y con todos los textos escritos, que lleva clientes listos directo a tu WhatsApp.',
+    deliverables: ['Página de hasta 6 secciones enfocada en ventas', 'Todos los textos comerciales incluidos', 'Botón y formulario directo a WhatsApp'],
     planId: 'presencia-digital',
   },
 ];
@@ -86,13 +91,14 @@ export const services: readonly Service[] = [
 /** Comparación con lo habitual en el mercado chileno (research/estudio-mercado-chile.md, secciones 4 y 5). */
 export const difference = {
   title: 'Lo que normalmente no te dicen',
-  lead: 'Revisamos cómo se venden estos servicios en Chile. Esto es lo que suele quedar fuera, y lo que aquí va por escrito.',
+  lead: 'Revisamos cómo se venden estos servicios en Chile. Esto es lo que suele frenar tus ventas, y lo que aquí va por escrito.',
   rows: [
-    { usual: 'Los textos los pones tú, y el plazo corre desde que los entregas.', here: 'Los textos los escribo yo, a partir de una conversación contigo.' },
+    { usual: 'Se demoran semanas o meses en entregarte una página básica.', here: 'Entrega rápida: entre 48 horas y 5 días hábiles según el plan.' },
+    { usual: 'Los textos los pones tú, y el plazo corre desde que los entregas.', here: 'Los textos los escribo yo, a partir de nuestra conversación inicial.' },
     { usual: 'Cotizaciones en el aire y cobros sorpresa a mitad de camino.', here: 'Propuesta clara y por escrito antes de empezar cada plan.' },
     { usual: 'Revisiones sin número: nunca sabes cuántos cambios puedes pedir.', here: 'Cada plan dice cuántas rondas de revisión incluye.' },
-    { usual: 'Atención al cliente = chatbot con mensualidad y costos por mensaje.', here: 'WhatsApp Business gratuito, ordenado y con tus respuestas escritas. Pago único.' },
-    { usual: 'Una agencia, varios intermediarios.', here: 'Una persona: te responde quien hace el trabajo.' },
+    { usual: 'Atención al cliente = chatbot caro con mensualidad y costos por mensaje.', here: 'WhatsApp Business gratuito, ordenado y con tus respuestas escritas. Pago único.' },
+    { usual: 'Una agencia, varios intermediarios que no conocen tu negocio.', here: 'Una persona: te responde y ejecuta quien hace el trabajo.' },
   ],
 } as const;
 
@@ -106,8 +112,8 @@ export const process = {
   title: 'Cómo trabajo',
   lead: 'Sigues tu proyecto como sigues un envío: sabes en qué etapa está y qué viene después.',
   steps: [
-    { status: 'Recibido', title: 'Conversación inicial', text: 'Me cuentas de tu negocio por WhatsApp o videollamada. Es sin costo y te digo qué plan te sirve.' },
-    { status: 'Preparando', title: 'Propuesta por escrito y abono', text: 'Te envío qué incluye, el plazo y el valor final. Si te parece, abonas el 50\u00A0% por transferencia o link de pago seguro y reservamos tu fecha.' },
+    { status: 'Recibido', title: 'Conversación inicial', text: 'Me cuentas de tu negocio por WhatsApp o videollamada. Es sin costo y te digo qué plan te sirve para vender más.' },
+    { status: 'Preparando', title: 'Propuesta por escrito y abono', text: 'Te envío qué incluye, los días hábiles de entrega y el valor final. Si te parece, abonas el 50\u00A0% por transferencia o link de pago seguro y reservamos tu fecha.' },
     { status: 'En camino', title: 'Escribo y armo', text: 'Escribo los textos, ordeno tu información y armo cada entregable. Tú revisas y apruebas en las rondas de revisión.' },
     { status: 'Entregado', title: 'Entrega y capacitación', text: 'Te entrego todo funcionando y te enseño a usarlo. Pagas el 50\u00A0% restante.' },
   ] satisfies readonly ProcessStep[],
@@ -116,12 +122,12 @@ export const process = {
 export const story = {
   title: 'Una persona, no una agencia',
   paragraphs: [
-    'Detrás de KIZUNALM hay una profesional con más de diez años en atención al cliente. Sé lo que pregunta una persona antes de comprar, lo que la hace dudar y lo que la hace volver.',
-    'También estudié desarrollo web, así que la página, las publicaciones y las respuestas las hago yo misma, con el mismo criterio y la misma voz.',
+    'Detrás de KIZUNALM hay una profesional con más de diez años en atención al cliente y ventas. Sé exactamente qué pregunta una persona antes de comprar, qué la frena y qué la convence de transferir.',
+    'También estudié desarrollo web, así que la página, las publicaciones y las respuestas las armo yo misma, con velocidad, criterio comercial y una sola voz.',
   ],
   nameTitle: 'Por qué KIZUNALM',
   nameText: 'Kizuna (絆) es una palabra japonesa: el vínculo entre las personas. Es lo que quiero que tu negocio construya con cada cliente. LM son las iniciales de mis sobrinos, el vínculo más importante que tengo.',
-  facts: ['+10 años en atención al cliente', 'Desarrollo web con HTML, CSS y JavaScript', 'Santiago de Chile'],
+  facts: ['+10 años en atención al cliente y ventas', 'Desarrollo web con HTML, CSS y JavaScript', 'Santiago de Chile'],
 } as const;
 
 export interface Faq {
@@ -131,7 +137,7 @@ export interface Faq {
 
 export const faqs: readonly Faq[] = [
   { question: '¿Cómo pago?', answer: 'Reservas tu proyecto con un abono del 50\u00A0% mediante transferencia bancaria o link de pago seguro (tarjeta de crédito, débito o prepago). El 50\u00A0% restante lo pagas cuando te entrego todo.' },
-  { question: '¿Tengo que preparar los textos?', answer: 'No. A partir de la conversación inicial los escribo yo. Tú los revisas y los apruebas en las rondas de revisión.' },
+  { question: '¿Tengo que preparar los textos?', answer: 'No. A partir de la conversación inicial los escribo yo con enfoque comercial. Tú los revisas y los apruebas en las rondas de revisión.' },
   { question: '¿Hay que pagar una mensualidad?', answer: 'No es obligatoria. Los planes son pago único. Si quieres que me encargue de los cambios después de la entrega, existe la mantención mensual, sin permanencia.' },
   { question: '¿Necesito un chatbot o pagar la API de WhatsApp?', answer: 'No. Trabajo con la app gratuita WhatsApp Business, así que no hay mensualidad ni costos de Meta por mensaje.' },
   { question: '¿Cuántos cambios puedo pedir?', answer: 'Cada plan dice cuántas rondas de revisión incluye. Los cambios posteriores entran en la mantención mensual o se cotizan aparte, siempre con el valor acordado antes de hacerlos.' },

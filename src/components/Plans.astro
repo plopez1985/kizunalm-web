@@ -11,6 +11,8 @@ const quoteHref = (name: string) =>
   `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(`Hola Patricia, vi KIZUNALM y quiero cotizar el plan ${name}. Mi negocio es: `)}`;
 const askHref = (name: string) =>
   `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(`Hola Patricia, tengo una pregunta sobre el plan ${name}. Mi negocio es: `)}`;
+const maintenanceHref = (name: string) =>
+  `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(`Hola Patricia, me interesa delegar la mantención mensual (${name}) para mi negocio. Te cuento qué vendo: `)}`;
 ---
 
 <section id="planes" class="plans page" aria-labelledby="plans-title">
@@ -94,19 +96,21 @@ const askHref = (name: string) =>
   }
 
   <div class="addons">
-    <div class="addon-group">
-      <h3>Mantención mensual <span>opcional, sin permanencia</span></h3>
+    <div class="addon-group maintenance-highlight">
+      <div class="addon-badge">INGRESO CONTINUO · SIN PERMANENCIA</div>
+      <h3>Mantención mensual <span>¿Prefieres delegar los cambios y mantener tus ventas activas todo el mes?</span></h3>
       <ul>
         {maintenance.map((item) => (
-          <li class="label ticket">
+          <li class="label ticket ticket-featured">
             <div><strong>{item.name}</strong><p>{item.includes}</p></div>
-            <a class="btn btn-ghost ticket-btn" href={quoteHref(`Mantención: ${item.name}`)} target="_blank" rel="noopener noreferrer">Consultar</a>
+            <a class="btn btn-tape ticket-btn" href={maintenanceHref(item.name)} target="_blank" rel="noopener noreferrer"><WhatsAppIcon />Sumar</a>
           </li>
         ))}
       </ul>
     </div>
     <div class="addon-group">
-      <h3>Extras <span>para sumar a cualquier plan</span></h3>
+      <div class="addon-badge secondary">COMPLEMENTOS</div>
+      <h3>Extras <span>para potenciar cualquier plan desde el día uno</span></h3>
       <ul>
         {extras.map((item) => (
           <li class="label ticket">
@@ -167,11 +171,14 @@ const askHref = (name: string) =>
   .plan-actions.inline .btn { width: auto; }
   .featured :global(.featured-code) { --barcode-height: 52px; max-width: 360px; }
 
-  .addons { margin-top: clamp(40px, 5vw, 64px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
+  .addons { margin-top: clamp(48px, 6vw, 80px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 3.5vw, 44px); align-items: start; }
+  .addon-badge { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.12em; padding: 4px 10px; background: var(--tape); color: var(--ink); border: 1.5px solid var(--ink); border-radius: 2px; margin-bottom: 10px; }
+  .addon-badge.secondary { background: transparent; color: var(--ink-2); border-color: var(--rule); }
   .addon-group h3 { font-size: clamp(28px, 3vw, 38px); margin-bottom: 16px; }
   .addon-group h3 span { display: block; margin-top: 6px; font-size: 15px; font-weight: 600; font-variation-settings: "wdth" 100; color: var(--kraft-ink); }
   .addon-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
   .ticket { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 16px 20px; }
+  .ticket-featured { border-left: 4px solid var(--tape); }
   .ticket strong { font-size: 18px; }
   .ticket p { font-size: 14px; color: var(--ink-2); }
   .ticket-btn { min-height: 40px; padding-inline: 14px; font-size: 14px; white-space: nowrap; }
